@@ -1,0 +1,17 @@
+pyspark==3.5.4
+pandas
+numpy
+scikit-learn
+xgboost
+lightgbm
+matplotlib
+seaborn
+plotly
+jupyterlab
+ipykernel
+streamlit
+joblib
+pyarrow
+pydeck
+geopandas
+shapely

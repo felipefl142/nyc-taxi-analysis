@@ -1,0 +1,27 @@
+# Data
+/data/
+/models/
+
+# Virtual environments
+.venv/
+venv/
+env/
+.env/
+
+# Large files
+*.csv
+*.parquet
+
+# Python
+__pycache__/
+*.pyc
+
+# Jupyter
+.ipynb_checkpoints/
+
+# App data/models (deployed copies)
+/app/models/
+/app/data/
+
+# OS
+.DS_Store
